@@ -2,7 +2,7 @@
 
 # Carlos Miguel J. Biacolo
 
-**Information Technology Student | Database Management & Software Development**
+**Information Technology Student**
 ---
 
 ## About Me
