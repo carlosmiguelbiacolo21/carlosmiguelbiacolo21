@@ -1,7 +1,8 @@
+<img src="photo_2026-12-01_21-52-09.jpg" alt="Carlos Miguel J. Biacolo" width="160" align="right">
+
 # Carlos Miguel J. Biacolo
 
 **Information Technology Student | Database Management & Software Development**
-
 ---
 
 ## About Me
